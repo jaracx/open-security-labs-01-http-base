@@ -1,0 +1,27 @@
+{
+  "name": "01-http-base",
+  "version": "1.0.0",
+  "description": "Lab 01: API HTTP base con Express y una matriz de endpoints para notas.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "http",
+    "express",
+    "api",
+    "notes",
+    "lab"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
